@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Registrum — Norwegian fishing fleet</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0f11;--bg2:#16171b;--bg3:#1e1f25;--fg:#d4d3cc;--fg2:#8a897f;--fg3:#5a5952;--bd:#2a2b30;--grn:#4cba80;--red:#f08080;--blu:#6aadea;--amb:#e8b84a;--pur:#b0a0e8;--cor:#ea7856}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--fg);padding:24px 20px;max-width:960px;margin:0 auto;font-size:14px;line-height:1.5}
+h1{font-size:18px;font-weight:600;letter-spacing:-0.3px;margin-bottom:2px}
+.sub{color:var(--fg2);font-size:12px;margin-bottom:20px}
+.sub span{color:var(--fg3)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.kpi{flex:1;min-width:85px;padding:10px 12px;border-radius:8px;background:var(--bg2);border:0.5px solid var(--bd)}
+.kpi .v{font-size:20px;font-weight:600;font-family:'IBM Plex Mono',monospace;letter-spacing:-1px}
+.kpi .l{font-size:10px;color:var(--fg2);margin-top:2px;text-transform:uppercase;letter-spacing:0.5px}
+.kpi.dnb{border-left:2px solid var(--blu)}
+.sec{font-weight:600;font-size:13px;color:var(--fg2);text-transform:uppercase;letter-spacing:1px;margin:24px 0 10px;display:flex;align-items:center;gap:10px}
+.sec::after{content:'';flex:1;height:0.5px;background:var(--bd)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:8px}
+th{text-align:left;font-weight:500;font-size:10px;color:var(--fg3);padding:5px 6px;border-bottom:1px solid var(--bd);text-transform:uppercase;letter-spacing:0.5px}
+td{padding:5px 6px;border-bottom:0.5px solid var(--bd)}
+tr:hover td{background:var(--bg2)}
+.r{text-align:right;font-family:'IBM Plex Mono',monospace;font-size:12px}
+.pos{color:var(--grn)}.neg{color:var(--red)}
+.note{font-size:11px;color:var(--fg3);margin-bottom:16px;line-height:1.6;padding:8px 10px;border-left:2px solid var(--bd);border-radius:0 4px 4px 0}
+.pill{display:inline-block;padding:1px 7px;border-radius:8px;font-size:10px;font-weight:500}
+.p-dnb{background:#1a2430;color:var(--blu)}
+.p-oth{background:#1e1f25;color:var(--fg2)}
+.p-no{background:#2e2610;color:var(--amb)}
+.p-g{background:#1a2e22;color:var(--grn)}
+.bar-row{display:flex;height:20px;border-radius:4px;overflow:hidden;margin:6px 0 12px}
+.bar-row div{display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:500;color:#fff;min-width:24px}
+.live{display:inline-flex;align-items:center;gap:3px;font-size:11px;color:var(--grn)}
+.live::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--grn);animation:bl 2s infinite}
+@keyframes bl{0%,100%{opacity:1}50%{opacity:.2}}
+.sig{display:flex;align-items:center;gap:10px;padding:6px 0;border-bottom:0.5px solid var(--bd);font-size:12px}
+.sig-l{flex:1;color:var(--fg)}.sig-v{font-family:'IBM Plex Mono',monospace;font-weight:500;min-width:70px;text-align:right}.sig-r{flex:1.5;color:var(--fg3);font-size:11px}
+.flag{padding:1px 5px;border-radius:3px;font-size:9px;font-weight:500}
+.flag-d{background:#2e1a1a;color:var(--red)}
+.flag-w{background:#2e2610;color:var(--amb)}
+.footer{margin-top:30px;padding-top:12px;border-top:0.5px solid var(--bd);font-size:10px;color:var(--fg3);line-height:1.8}
+.loading{text-align:center;padding:60px;color:var(--fg3)}
+</style>
+</head>
+<body>
+<h1>Registrum — Norwegian fishing fleet</h1>
+<p class="sub">Bank-segmented via løsøreregisteret panthaver <span>·</span> fangstdata × finstat × BarentsWatch live <span>·</span> updated <span id="updated">—</span></p>
+
+<div id="app"><div class="loading">loading fleet data…</div></div>
+
+<script>
+const fmt = n => n == null ? '—' : typeof n === 'number' ? n.toLocaleString('en-US') : n
+const money = (n, suffix='') => n == null ? '—' : (n >= 0 ? '' : '') + Math.abs(n).toLocaleString('en-US') + suffix
+const ni = n => n == null ? '—' : `<span class="${n >= 0 ? 'pos' : 'neg'}">${n >= 0 ? '+' : ''}${fmt(n)}</span>`
+
+fetch('data.json').then(r => r.json()).then(render).catch(e => {
+  document.getElementById('app').innerHTML = `<div class="loading">failed to load data: ${e.message}</div>`
+})
+
+function render(D) {
+  const k = D.kpis
+  document.getElementById('updated').textContent = D.updated
+
+  const bankBar = (D.bank_segments || D.bank || []).map(b => {
+    const total = (D.bank_segments || D.bank).reduce((s,x) => s + (x.tonnes||0), 0)
+    const pct = Math.round(100 * (b.tonnes||0) / total)
+    const colors = {'DNB only':'#6aadea','DNB + other':'#b0a0e8','Other bank':'#5a5952','No bank lien':'#2a2b30','No løsøre':'#2a2b30'}
+    return `<div style="width:${pct}%;background:${colors[b.segment]||'#333'}">${pct > 4 ? pct+'%' : ''}</div>`
+  }).join('')
+
+  const bankRows = (D.bank_segments || D.bank || []).map(b => {
+    const cls = b.segment?.includes('DNB') ? 'p-dnb' : b.segment === 'Other bank' ? 'p-oth' : 'p-no'
+    return `<tr><td><span class="pill ${cls}">${b.segment}</span></td><td class="r">${fmt(b.vessels)}</td><td class="r">${fmt(b.tonnes)}</td><td class="r">${fmt(b.avg_tonnes)}</td><td class="r">${fmt(b.avg_rev)}</td><td class="r">${ni(b.avg_ni)}</td><td class="r">${fmt(b.dnb_lien_m)}</td></tr>`
+  }).join('')
+
+  const trendRows = (D.trends||[]).map(t => {
+    const style = t.year >= 2025 ? ' style="color:var(--fg3)"' : ''
+    return `<tr${style}><td>${t.year}${t.year>=2025?'*':''}</td><td class="r">${fmt(t.vessels)}</td><td class="r">${fmt(t.tonnes)}</td><td class="r">${fmt(t.value_mnok)}</td><td class="r">${fmt(t.avg_tonnes)} t</td><td class="r">${fmt(t.avg_days)}</td><td class="r">${fmt(t.avg_das)}</td><td class="r">${ni(t.avg_ni)}</td></tr>`
+  }).join('')
+
+  const dnbRows = (D.dnb_top||[]).slice(0,15).map(v => {
+    const liveCell = v.lat ? `<span class="live">${v.lat}°N</span>` : ''
+    const flags = []
+    if (v.ni != null && v.ni < -50) flags.push('<span class="flag flag-d">loss</span>')
+    return `<tr><td>${v.vessel_name} ${flags.join(' ')}</td><td class="r">${fmt(v.catch_tonnes)}</td><td class="r">${money(v.value_knok)}</td><td class="r">${money(v.rev)}</td><td class="r">${ni(v.ni)}</td><td class="r">${fmt(v.dnb_lien_m)}</td><td class="r">${fmt(v.ais_days)}</td><td>${liveCell}</td></tr>`
+  }).join('')
+
+  const gearRows = (D.gear||[]).map(g =>
+    `<tr><td>${g.gear_type}</td><td class="r">${fmt(g.vessels)}</td><td class="r">${fmt(g.tonnes)}</td><td class="r">${g.pct}%</td></tr>`
+  ).join('')
+
+  document.getElementById('app').innerHTML = `
+<div class="row">
+  <div class="kpi"><div class="v">${fmt(k.total_vessels)}</div><div class="l">Vessels</div></div>
+  <div class="kpi"><div class="v">${fmt(k.with_orgnr)}</div><div class="l">With orgnr</div></div>
+  <div class="kpi"><div class="v">${fmt(k.with_fin || k.with_financials)}</div><div class="l">With finstat</div></div>
+  <div class="kpi"><div class="v">${fmt(k.live || k.live_tracked)}</div><div class="l"><span class="live">Live now</span></div></div>
+  <div class="kpi dnb"><div class="v">${fmt(k.dnb_vessels)}</div><div class="l">DNB vessels</div></div>
+  <div class="kpi dnb"><div class="v">${fmt(k.dnb_bnok)} B</div><div class="l">DNB lien (NOK)</div></div>
+</div>
+
+<div class="sec">Bank segment — 2024</div>
+<table>
+<tr><th>Segment</th><th class="r">Vessels</th><th class="r">Catch (t)</th><th class="r">Avg catch</th><th class="r">Avg rev (M)</th><th class="r">Avg NI (M)</th><th class="r">DNB lien (M)</th></tr>
+${bankRows}
+</table>
+<div class="bar-row">${bankBar}</div>
+
+<div class="sec">DNB fleet — top 15 by catch</div>
+<table>
+<tr><th>Vessel</th><th class="r">Catch (t)</th><th class="r">Value (M)</th><th class="r">Rev (M)</th><th class="r">NI (M)</th><th class="r">Lien (M)</th><th class="r">DAS</th><th>Live</th></tr>
+${dnbRows}
+</table>
+<div class="note">Revenue, NI, lien in MNOK. DAS = days at sea from AIS (Apr-Jun 2025). Lien = sum of krav.belop from løsøreregisteret.</div>
+
+<div class="sec">Fleet trends</div>
+<table>
+<tr><th>Year</th><th class="r">Vessels</th><th class="r">Catch (kt)</th><th class="r">Value (M)</th><th class="r">Avg catch</th><th class="r">Land. days</th><th class="r">AIS DAS</th><th class="r">Avg NI (M)</th></tr>
+${trendRows}
+</table>
+<div class="note">*2025 partial year. AIS DAS available for Apr-Jun 2025 only (91-day backfill window).</div>
+
+<div class="sec">Gear type — 2024</div>
+<table>
+<tr><th>Gear</th><th class="r">Vessels</th><th class="r">Catch (t)</th><th class="r">Share</th></tr>
+${gearRows}
+</table>
+
+<div class="sec">Credit signals</div>
+<div class="sig"><span class="sig-l">Catch per vessel</span><span class="sig-v neg">-12%</span><span class="sig-r">since 2022 — fleet growing faster than catch</span></div>
+<div class="sig"><span class="sig-l">Landing days</span><span class="sig-v neg">30 → 35</span><span class="sig-r">less time fishing — quota pressure</span></div>
+<div class="sig"><span class="sig-l">DNB-only segment</span><span class="sig-v neg">-11M</span><span class="sig-r">loss-making on average — worse than market</span></div>
+<div class="sig"><span class="sig-l">Aker BioMarine</span><span class="sig-v neg">-74M</span><span class="sig-r">3 vessels, 319K tonnes krill, 46% of DNB fleet tonnage</span></div>
+<div class="sig"><span class="sig-l">Havfisk/Lerøy</span><span class="sig-v pos">+143M</span><span class="sig-r">3 cod/haddock trawlers — best quality in DNB portfolio</span></div>
+
+<div class="footer">
+  Source: fangstdata (sluttseddel 2020–2025) × fartøyregisteret (4,665 vessels) × finstat (Regnskapsregisteret, R-type)
+  × BarentsWatch live AIS × løsøreregisteret (panthaver = rollegruppe.rett).<br>
+  DNB group = 984851006 + 816521432 + 920953743 + 858043042 + 985621551 + 914782007.<br>
+  Pipeline: 9 repos, 6 GCP Cloud Run Jobs, 4 Cloud Schedulers. Data refreshed daily at 08:00 Oslo.
+</div>`
+}
+</script>
+</body>
+</html>

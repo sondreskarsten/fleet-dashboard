@@ -1,0 +1,3537 @@
+{
+  "kpis": {
+    "total_vessels": 6292,
+    "with_orgnr": 3586,
+    "with_financials": 9107,
+    "live_tracked": 342,
+    "dnb_vessels": 202,
+    "dnb_lien_bnok": 68.0
+  },
+  "trends": [
+    {
+      "year": 2020,
+      "vessels": 3304,
+      "total_tonnes": 2170168.0,
+      "value_mnok": 19957.0,
+      "avg_tonnes": 575.0,
+      "avg_landing_days": 33.0,
+      "avg_ais_das": 38.0,
+      "avg_ni_mnok": 2.0
+    },
+    {
+      "year": 2021,
+      "vessels": 3401,
+      "total_tonnes": 2232230.0,
+      "value_mnok": 21872.0,
+      "avg_tonnes": 583.0,
+      "avg_landing_days": 36.0,
+      "avg_ais_das": 39.0,
+      "avg_ni_mnok": 3.0
+    },
+    {
+      "year": 2022,
+      "vessels": 3500,
+      "total_tonnes": 2308333.0,
+      "value_mnok": 27547.0,
+      "avg_tonnes": 584.0,
+      "avg_landing_days": 35.0,
+      "avg_ais_das": 39.0,
+      "avg_ni_mnok": 2.0
+    },
+    {
+      "year": 2023,
+      "vessels": 3586,
+      "total_tonnes": 2242645.0,
+      "value_mnok": 28997.0,
+      "avg_tonnes": 557.0,
+      "avg_landing_days": 35.0,
+      "avg_ais_das": 39.0,
+      "avg_ni_mnok": 2.0
+    },
+    {
+      "year": 2024,
+      "vessels": 3689,
+      "total_tonnes": 2124561.0,
+      "value_mnok": 29319.0,
+      "avg_tonnes": 513.0,
+      "avg_landing_days": 30.0,
+      "avg_ais_das": 39.0,
+      "avg_ni_mnok": 2.0
+    },
+    {
+      "year": 2025,
+      "vessels": 3766,
+      "total_tonnes": 1861134.0,
+      "value_mnok": 14573.0,
+      "avg_tonnes": 442.0,
+      "avg_landing_days": 29.0,
+      "avg_ais_das": 39.0,
+      "avg_ni_mnok": NaN
+    }
+  ],
+  "bank_segments": [
+    {
+      "segment": "Other bank",
+      "vessels": 953,
+      "total_tonnes": 1141244.0,
+      "avg_tonnes": 978.0,
+      "avg_rev": 33.0,
+      "avg_ni": 3.0,
+      "dnb_lien_m": 0.0
+    },
+    {
+      "segment": "DNB only",
+      "vessels": 129,
+      "total_tonnes": 561655.0,
+      "avg_tonnes": 3383.0,
+      "avg_rev": 116.0,
+      "avg_ni": -11.0,
+      "dnb_lien_m": 39047.0
+    },
+    {
+      "segment": NaN,
+      "vessels": 2534,
+      "total_tonnes": 286315.0,
+      "avg_tonnes": 106.0,
+      "avg_rev": 8.0,
+      "avg_ni": 2.0,
+      "dnb_lien_m": NaN
+    },
+    {
+      "segment": "DNB + other",
+      "vessels": 73,
+      "total_tonnes": 135347.0,
+      "avg_tonnes": 1353.0,
+      "avg_rev": 76.0,
+      "avg_ni": 8.0,
+      "dnb_lien_m": 29129.0
+    }
+  ],
+  "dnb_top": [
+    {
+      "vessel_name": "ANTARCTIC ENDURANCE",
+      "orgnr": "988354139",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 150655.5,
+      "value_knok": 66821.0,
+      "rev": 1934.0,
+      "ni": -74.0,
+      "dnb_lien_m": 1800.0,
+      "n_liens": 3,
+      "ais_days": NaN,
+      "lat": NaN,
+      "lon": NaN,
+      "nav": null
+    },
+    {
+      "vessel_name": "ANTARCTIC SEA",
+      "orgnr": "988354139",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 101090.4,
+      "value_knok": 44183.0,
+      "rev": 1934.0,
+      "ni": -74.0,
+      "dnb_lien_m": 1800.0,
+      "n_liens": 3,
+      "ais_days": NaN,
+      "lat": NaN,
+      "lon": NaN,
+      "nav": null
+    },
+    {
+      "vessel_name": "SAGA SEA",
+      "orgnr": "988354139",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 67546.2,
+      "value_knok": 34722.0,
+      "rev": 1934.0,
+      "ni": -74.0,
+      "dnb_lien_m": 1800.0,
+      "n_liens": 3,
+      "ais_days": NaN,
+      "lat": NaN,
+      "lon": NaN,
+      "nav": null
+    },
+    {
+      "vessel_name": "SLAATTER\u00d8Y",
+      "orgnr": "979356749",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 16258.4,
+      "value_knok": 95316.0,
+      "rev": 264.0,
+      "ni": 43.0,
+      "dnb_lien_m": 6000.0,
+      "n_liens": 8,
+      "ais_days": 43.0,
+      "lat": 60.0,
+      "lon": 2.9,
+      "nav": 8
+    },
+    {
+      "vessel_name": "CETUS",
+      "orgnr": "976117492",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 13341.6,
+      "value_knok": 91766.0,
+      "rev": 183.0,
+      "ni": 27.0,
+      "dnb_lien_m": 65.0,
+      "n_liens": 7,
+      "ais_days": 41.0,
+      "lat": 59.3,
+      "lon": 5.3,
+      "nav": 5
+    },
+    {
+      "vessel_name": "SILLE MARIE",
+      "orgnr": "861323382",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 11538.5,
+      "value_knok": 66715.0,
+      "rev": 69.0,
+      "ni": 4.0,
+      "dnb_lien_m": 60.0,
+      "n_liens": 5,
+      "ais_days": 46.0,
+      "lat": NaN,
+      "lon": NaN,
+      "nav": null
+    },
+    {
+      "vessel_name": "NORDTIND",
+      "orgnr": "916606605",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 9506.8,
+      "value_knok": 249523.0,
+      "rev": 871.0,
+      "ni": 102.0,
+      "dnb_lien_m": 760.0,
+      "n_liens": 4,
+      "ais_days": 46.0,
+      "lat": 76.2,
+      "lon": 29.6,
+      "nav": 0
+    },
+    {
+      "vessel_name": "MANON",
+      "orgnr": "979356749",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 9464.5,
+      "value_knok": 67381.0,
+      "rev": 264.0,
+      "ni": 43.0,
+      "dnb_lien_m": 6000.0,
+      "n_liens": 8,
+      "ais_days": 43.0,
+      "lat": 60.0,
+      "lon": 5.2,
+      "nav": 5
+    },
+    {
+      "vessel_name": "SUNDER\u00d8Y",
+      "orgnr": "979841345",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 9284.7,
+      "value_knok": 263437.0,
+      "rev": 810.0,
+      "ni": 143.0,
+      "dnb_lien_m": 1070.0,
+      "n_liens": 5,
+      "ais_days": 39.0,
+      "lat": 76.2,
+      "lon": 29.8,
+      "nav": 0
+    },
+    {
+      "vessel_name": "GADUS NEPTUN",
+      "orgnr": "814724492",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8987.2,
+      "value_knok": 235678.0,
+      "rev": 628.0,
+      "ni": 77.0,
+      "dnb_lien_m": 760.0,
+      "n_liens": 4,
+      "ais_days": 41.0,
+      "lat": 73.1,
+      "lon": 17.6,
+      "nav": 8
+    },
+    {
+      "vessel_name": "LANG\u00d8Y",
+      "orgnr": "979841345",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8806.0,
+      "value_knok": 237158.0,
+      "rev": 810.0,
+      "ni": 143.0,
+      "dnb_lien_m": 1070.0,
+      "n_liens": 5,
+      "ais_days": 39.0,
+      "lat": 76.2,
+      "lon": 29.9,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KONGSFJORD",
+      "orgnr": "814724492",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8794.7,
+      "value_knok": 203496.0,
+      "rev": 628.0,
+      "ni": 77.0,
+      "dnb_lien_m": 760.0,
+      "n_liens": 4,
+      "ais_days": 41.0,
+      "lat": NaN,
+      "lon": NaN,
+      "nav": null
+    },
+    {
+      "vessel_name": "GADUS POSEIDON",
+      "orgnr": "814724492",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8713.5,
+      "value_knok": 217608.0,
+      "rev": 628.0,
+      "ni": 77.0,
+      "dnb_lien_m": 760.0,
+      "n_liens": 4,
+      "ais_days": 41.0,
+      "lat": 69.1,
+      "lon": 13.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HOLM\u00d8Y",
+      "orgnr": "979841345",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8568.6,
+      "value_knok": 229370.0,
+      "rev": 810.0,
+      "ni": 143.0,
+      "dnb_lien_m": 1070.0,
+      "n_liens": 5,
+      "ais_days": 39.0,
+      "lat": 76.0,
+      "lon": 29.4,
+      "nav": 7
+    },
+    {
+      "vessel_name": "GRANIT",
+      "orgnr": "998367654",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8532.6,
+      "value_knok": 223481.0,
+      "rev": 224.0,
+      "ni": -7.0,
+      "dnb_lien_m": 6000.0,
+      "n_liens": 3,
+      "ais_days": 30.0,
+      "lat": 76.0,
+      "lon": 30.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "H\u00c5FLU",
+      "orgnr": "929824024",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8369.7,
+      "value_knok": 48033.0,
+      "rev": 49.0,
+      "ni": 1.0,
+      "dnb_lien_m": 18.0,
+      "n_liens": 5,
+      "ais_days": 38.0,
+      "lat": 59.2,
+      "lon": 5.5,
+      "nav": 7
+    },
+    {
+      "vessel_name": "H\u00c5FLU",
+      "orgnr": "929824024",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8369.7,
+      "value_knok": 48033.0,
+      "rev": 49.0,
+      "ni": -7.0,
+      "dnb_lien_m": 18.0,
+      "n_liens": 5,
+      "ais_days": 38.0,
+      "lat": 59.2,
+      "lon": 5.5,
+      "nav": 7
+    },
+    {
+      "vessel_name": "PRESTFJORD",
+      "orgnr": "979841345",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 8273.8,
+      "value_knok": 206036.0,
+      "rev": 810.0,
+      "ni": 143.0,
+      "dnb_lien_m": 1070.0,
+      "n_liens": 5,
+      "ais_days": 39.0,
+      "lat": 68.2,
+      "lon": 13.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "R\u00d8DHOLMEN",
+      "orgnr": "920888461",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 7825.1,
+      "value_knok": 38255.0,
+      "rev": 116.0,
+      "ni": 22.0,
+      "dnb_lien_m": 15.0,
+      "n_liens": 3,
+      "ais_days": 34.0,
+      "lat": 68.4,
+      "lon": 16.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "GADUS NJORD",
+      "orgnr": "916606605",
+      "length_group": "28 m og over ",
+      "gear_type": "Tr\u00e5l",
+      "catch_tonnes": 7820.8,
+      "value_knok": 191269.0,
+      "rev": 871.0,
+      "ni": 102.0,
+      "dnb_lien_m": 760.0,
+      "n_liens": 4,
+      "ais_days": 46.0,
+      "lat": 72.9,
+      "lon": 17.5,
+      "nav": 0
+    }
+  ],
+  "length_bank": [
+    {
+      "length_group": "11-14,99 m",
+      "bank": "DNB",
+      "vessels": 50,
+      "tonnes": 15198.0,
+      "avg_ni": -7.0
+    },
+    {
+      "length_group": "11-14,99 m",
+      "bank": "Other",
+      "vessels": 551,
+      "tonnes": 87055.0,
+      "avg_ni": 0.0
+    },
+    {
+      "length_group": "15-20,99 m",
+      "bank": "DNB",
+      "vessels": 11,
+      "tonnes": 10454.0,
+      "avg_ni": -11.0
+    },
+    {
+      "length_group": "15-20,99 m",
+      "bank": "Other",
+      "vessels": 69,
+      "tonnes": 21979.0,
+      "avg_ni": -1.0
+    },
+    {
+      "length_group": "21-27,99 m",
+      "bank": "DNB",
+      "vessels": 12,
+      "tonnes": 9894.0,
+      "avg_ni": -11.0
+    },
+    {
+      "length_group": "21-27,99 m",
+      "bank": "Other",
+      "vessels": 55,
+      "tonnes": 56129.0,
+      "avg_ni": 2.0
+    },
+    {
+      "length_group": "28 m og over ",
+      "bank": "DNB",
+      "vessels": 50,
+      "tonnes": 656496.0,
+      "avg_ni": 0.0
+    },
+    {
+      "length_group": "28 m og over ",
+      "bank": "Other",
+      "vessels": 188,
+      "tonnes": 1186250.0,
+      "avg_ni": 15.0
+    },
+    {
+      "length_group": "Under 11 m",
+      "bank": "DNB",
+      "vessels": 79,
+      "tonnes": 4961.0,
+      "avg_ni": -1.0
+    },
+    {
+      "length_group": "Under 11 m",
+      "bank": "Other",
+      "vessels": 2631,
+      "tonnes": 76130.0,
+      "avg_ni": -0.0
+    },
+    {
+      "length_group": NaN,
+      "bank": "Other",
+      "vessels": 0,
+      "tonnes": 16.0,
+      "avg_ni": -0.0
+    }
+  ],
+  "gear": [
+    {
+      "gear_type": "Tr\u00e5l",
+      "vessels": 300,
+      "tonnes": 1196684.0,
+      "pct": 56.3
+    },
+    {
+      "gear_type": "Not",
+      "vessels": 410,
+      "tonnes": 558539.0,
+      "pct": 26.3
+    },
+    {
+      "gear_type": "Konvensjonelle",
+      "vessels": 3352,
+      "tonnes": 369094.0,
+      "pct": 17.4
+    },
+    {
+      "gear_type": "Annet",
+      "vessels": 19,
+      "tonnes": 243.0,
+      "pct": 0.0
+    }
+  ],
+  "live": [
+    {
+      "vessel_name": "AAGE STEINAR",
+      "orgnr": "929218299",
+      "bank_segment": "Other bank",
+      "lat": 67.51,
+      "lon": 12.07,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "AKSEL JOHAN",
+      "orgnr": "924665971",
+      "bank_segment": "Other bank",
+      "lat": 71.19,
+      "lon": 28.26,
+      "sog": 1.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ALBACORE",
+      "orgnr": "931869779",
+      "bank_segment": "Other bank",
+      "lat": 61.92,
+      "lon": 5.16,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "ANDOPSV\u00c6RING",
+      "orgnr": "932217678",
+      "bank_segment": "Other bank",
+      "lat": 68.07,
+      "lon": 13.54,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "AND\u00d8YFISK",
+      "orgnr": "923749101",
+      "bank_segment": "Other bank",
+      "lat": 70.47,
+      "lon": 31.15,
+      "sog": 1.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ANGELSEN SENIOR",
+      "orgnr": "917336547",
+      "bank_segment": "Other bank",
+      "lat": 68.09,
+      "lon": 13.22,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ANN BRITA",
+      "orgnr": "983493432",
+      "bank_segment": NaN,
+      "lat": 67.94,
+      "lon": 13.08,
+      "sog": 0.6,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ANNA-SOFIE",
+      "orgnr": "984032358",
+      "bank_segment": NaN,
+      "lat": 67.94,
+      "lon": 13.09,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "ARCTIC OPILIO",
+      "orgnr": "915821820",
+      "bank_segment": NaN,
+      "lat": 69.65,
+      "lon": 18.98,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "ARCTIC PIONEER",
+      "orgnr": "915692559",
+      "bank_segment": NaN,
+      "lat": 69.63,
+      "lon": 18.95,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ARGO",
+      "orgnr": "988320404",
+      "bank_segment": "Other bank",
+      "lat": 62.36,
+      "lon": 5.66,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ARGO JUNIOR",
+      "orgnr": "996433978",
+      "bank_segment": NaN,
+      "lat": 61.99,
+      "lon": 5.33,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ARN\u00d8YFJORD",
+      "orgnr": "991403094",
+      "bank_segment": "Other bank",
+      "lat": 64.86,
+      "lon": 11.62,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ARN\u00d8YTIND",
+      "orgnr": "969061848",
+      "bank_segment": "Other bank",
+      "lat": 70.05,
+      "lon": 20.63,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ARN\u00d8YTIND SENIOR",
+      "orgnr": "969061848",
+      "bank_segment": "Other bank",
+      "lat": 70.98,
+      "lon": 25.96,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ASBJ\u00d8RN SELSBANE",
+      "orgnr": "959908214",
+      "bank_segment": "Other bank",
+      "lat": 69.98,
+      "lon": 16.94,
+      "sog": 1.0,
+      "nav": 8
+    },
+    {
+      "vessel_name": "ASTOR",
+      "orgnr": "936869327",
+      "bank_segment": NaN,
+      "lat": 58.34,
+      "lon": 8.6,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ASTRID",
+      "orgnr": "814216292",
+      "bank_segment": NaN,
+      "lat": 63.19,
+      "lon": 6.82,
+      "sog": 5.2,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ASTRID ANN",
+      "orgnr": "979759916",
+      "bank_segment": "Other bank",
+      "lat": 58.46,
+      "lon": 8.78,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ASTRID EMILIE",
+      "orgnr": "992544023",
+      "bank_segment": "Other bank",
+      "lat": 63.12,
+      "lon": 7.73,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ATLANTIC",
+      "orgnr": "987364637",
+      "bank_segment": "Other bank",
+      "lat": 62.44,
+      "lon": 6.28,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ATLANTIC VIKING",
+      "orgnr": "919714905",
+      "bank_segment": "Other bank",
+      "lat": 73.18,
+      "lon": 18.0,
+      "sog": 2.5,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ATL\u00d8Y VIKING",
+      "orgnr": "921543441",
+      "bank_segment": "Other bank",
+      "lat": 61.98,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BAKKE JR",
+      "orgnr": "817850332",
+      "bank_segment": "Other bank",
+      "lat": 63.12,
+      "lon": 7.73,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BAKKEV\u00c6RING",
+      "orgnr": "982095875",
+      "bank_segment": NaN,
+      "lat": 64.87,
+      "lon": 11.25,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BALLSTADV\u00c6RING",
+      "orgnr": "990034168",
+      "bank_segment": "Other bank",
+      "lat": 68.07,
+      "lon": 13.54,
+      "sog": 0.1,
+      "nav": 5
+    },
+    {
+      "vessel_name": "BALLSTAD\u00d8Y",
+      "orgnr": "922758824",
+      "bank_segment": "DNB only",
+      "lat": 70.98,
+      "lon": 25.97,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BARHOLM",
+      "orgnr": "997117034",
+      "bank_segment": "Other bank",
+      "lat": 60.28,
+      "lon": 5.09,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BARSTEIN",
+      "orgnr": "918634487",
+      "bank_segment": "Other bank",
+      "lat": 61.07,
+      "lon": 4.84,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BAUTAR",
+      "orgnr": "921419694",
+      "bank_segment": "Other bank",
+      "lat": 61.25,
+      "lon": 1.81,
+      "sog": 8.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BEN HUR",
+      "orgnr": "930058068",
+      "bank_segment": "DNB only",
+      "lat": 69.49,
+      "lon": 17.48,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BENJACO",
+      "orgnr": "990024227",
+      "bank_segment": "Other bank",
+      "lat": 59.79,
+      "lon": 5.69,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BERG SENIOR",
+      "orgnr": "918047018",
+      "bank_segment": "DNB + other",
+      "lat": 69.32,
+      "lon": 16.14,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BIRGERSON",
+      "orgnr": "928051536",
+      "bank_segment": NaN,
+      "lat": 70.99,
+      "lon": 24.7,
+      "sog": NaN,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BJ\u00d8RNHAUG",
+      "orgnr": "988012319",
+      "bank_segment": "Other bank",
+      "lat": 62.09,
+      "lon": 5.39,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BJ\u00d8RNTIND",
+      "orgnr": "995695855",
+      "bank_segment": NaN,
+      "lat": 68.13,
+      "lon": 13.43,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BOY-ANGEL",
+      "orgnr": "918572872",
+      "bank_segment": "Other bank",
+      "lat": 69.84,
+      "lon": 18.59,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BRATTHOLM",
+      "orgnr": "812161962",
+      "bank_segment": "Other bank",
+      "lat": 58.02,
+      "lon": 7.48,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BRATTSKJ\u00c6R",
+      "orgnr": "926068970",
+      "bank_segment": "Other bank",
+      "lat": 61.99,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BREIDTIND",
+      "orgnr": "930306029",
+      "bank_segment": "Other bank",
+      "lat": 73.11,
+      "lon": 17.62,
+      "sog": 2.5,
+      "nav": 0
+    },
+    {
+      "vessel_name": "BRIM\u00d8Y",
+      "orgnr": "930135682",
+      "bank_segment": "Other bank",
+      "lat": 71.89,
+      "lon": 24.97,
+      "sog": 2.3,
+      "nav": 5
+    },
+    {
+      "vessel_name": "BRIS",
+      "orgnr": "997652053",
+      "bank_segment": "Other bank",
+      "lat": 58.35,
+      "lon": 4.27,
+      "sog": 0.7,
+      "nav": 7
+    },
+    {
+      "vessel_name": "BUEFJORD",
+      "orgnr": "917503613",
+      "bank_segment": "Other bank",
+      "lat": 60.4,
+      "lon": 5.31,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "B\u00c5RAGUTT",
+      "orgnr": "992830883",
+      "bank_segment": "DNB + other",
+      "lat": 70.7,
+      "lon": 30.47,
+      "sog": 7.9,
+      "nav": 7
+    },
+    {
+      "vessel_name": "B\u00c5TSFJORD",
+      "orgnr": "916606605",
+      "bank_segment": "DNB only",
+      "lat": 73.07,
+      "lon": 17.78,
+      "sog": 3.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "B\u00d8MMELBAS",
+      "orgnr": "996144054",
+      "bank_segment": "Other bank",
+      "lat": 59.61,
+      "lon": 5.23,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "B\u00d8MMELFJORD",
+      "orgnr": "993367613",
+      "bank_segment": "Other bank",
+      "lat": 59.61,
+      "lon": 5.24,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "B\u00d8RNES",
+      "orgnr": "929347730",
+      "bank_segment": "Other bank",
+      "lat": 71.04,
+      "lon": 26.24,
+      "sog": 2.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "CETUS",
+      "orgnr": "976117492",
+      "bank_segment": "DNB only",
+      "lat": 59.34,
+      "lon": 5.3,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "CHRISTINA E",
+      "orgnr": "924565470",
+      "bank_segment": "Other bank",
+      "lat": 62.2,
+      "lon": 5.57,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "DYPFJORD",
+      "orgnr": "979710267",
+      "bank_segment": "Other bank",
+      "lat": 70.97,
+      "lon": 29.13,
+      "sog": 0.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "DYRNESV\u00c5G",
+      "orgnr": "935011094",
+      "bank_segment": "Other bank",
+      "lat": 58.85,
+      "lon": 3.61,
+      "sog": 2.7,
+      "nav": 7
+    },
+    {
+      "vessel_name": "EDNA SYNN\u00d8VE",
+      "orgnr": "918634223",
+      "bank_segment": "DNB + other",
+      "lat": 64.3,
+      "lon": 9.97,
+      "sog": 9.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "EGGUMSV\u00c6RING",
+      "orgnr": "997066367",
+      "bank_segment": NaN,
+      "lat": 68.07,
+      "lon": 13.54,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "EIDV\u00c5GFISK",
+      "orgnr": "994092995",
+      "bank_segment": "Other bank",
+      "lat": 70.67,
+      "lon": 23.66,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "EIGENES",
+      "orgnr": "925687162",
+      "bank_segment": "Other bank",
+      "lat": 58.02,
+      "lon": 7.48,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "EINAR ERLEND",
+      "orgnr": "994770179",
+      "bank_segment": NaN,
+      "lat": 66.8,
+      "lon": 13.44,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ELDJARN",
+      "orgnr": "923489010",
+      "bank_segment": "Other bank",
+      "lat": 59.61,
+      "lon": 5.24,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ELISABETH",
+      "orgnr": "980891259",
+      "bank_segment": "Other bank",
+      "lat": 59.61,
+      "lon": 5.23,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "EMMA",
+      "orgnr": "919028041",
+      "bank_segment": "DNB only",
+      "lat": 62.68,
+      "lon": 6.67,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "EROS",
+      "orgnr": "977390176",
+      "bank_segment": "Other bank",
+      "lat": 62.32,
+      "lon": 5.65,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FAN\u00d8YV\u00c5G",
+      "orgnr": "986997873",
+      "bank_segment": "Other bank",
+      "lat": 61.38,
+      "lon": 4.26,
+      "sog": 8.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FISKEBANK",
+      "orgnr": "929630092",
+      "bank_segment": "Other bank",
+      "lat": 61.97,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FISKEBAS",
+      "orgnr": "992241446",
+      "bank_segment": "Other bank",
+      "lat": 61.6,
+      "lon": 5.04,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FISKESKJER",
+      "orgnr": "980863778",
+      "bank_segment": "Other bank",
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "FISK\u00d8Y",
+      "orgnr": "969061848",
+      "bank_segment": "Other bank",
+      "lat": 68.24,
+      "lon": 14.54,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FJELLM\u00d8Y",
+      "orgnr": "920191029",
+      "bank_segment": "Other bank",
+      "lat": 72.4,
+      "lon": 23.71,
+      "sog": 1.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "FLIPPER",
+      "orgnr": "998585120",
+      "bank_segment": "Other bank",
+      "lat": 61.98,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FONNES",
+      "orgnr": "961109337",
+      "bank_segment": NaN,
+      "lat": 60.81,
+      "lon": 4.97,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "FORTUNA",
+      "orgnr": "997285700",
+      "bank_segment": "Other bank",
+      "lat": 69.54,
+      "lon": 17.67,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "FREK\u00d8Y VIKING",
+      "orgnr": "974536986",
+      "bank_segment": "Other bank",
+      "lat": 63.28,
+      "lon": 7.14,
+      "sog": 0.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FRUHOLMEN",
+      "orgnr": "994268511",
+      "bank_segment": "DNB only",
+      "lat": 69.67,
+      "lon": 18.75,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "FR\u00d8YANES",
+      "orgnr": "925358819",
+      "bank_segment": "Other bank",
+      "lat": 76.4,
+      "lon": 30.21,
+      "sog": 3.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FR\u00d8YANES JUNIOR",
+      "orgnr": "960541499",
+      "bank_segment": "Other bank",
+      "lat": 72.32,
+      "lon": 21.41,
+      "sog": 2.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "FR\u00d8YBANKEN",
+      "orgnr": "923405607",
+      "bank_segment": NaN,
+      "lat": 67.93,
+      "lon": 13.09,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FR\u00d8YHAV",
+      "orgnr": "894867132",
+      "bank_segment": NaN,
+      "lat": 61.6,
+      "lon": 5.04,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "FYRHOLM",
+      "orgnr": "929572351",
+      "bank_segment": "Other bank",
+      "lat": 59.74,
+      "lon": 5.21,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "F\u00d8NIKS",
+      "orgnr": "913783344",
+      "bank_segment": "Other bank",
+      "lat": 62.46,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "GADUS NEPTUN",
+      "orgnr": "814724492",
+      "bank_segment": "DNB only",
+      "lat": 73.13,
+      "lon": 17.64,
+      "sog": 2.9,
+      "nav": 8
+    },
+    {
+      "vessel_name": "GADUS NJORD",
+      "orgnr": "916606605",
+      "bank_segment": "DNB only",
+      "lat": 72.93,
+      "lon": 17.46,
+      "sog": 3.8,
+      "nav": 0
+    },
+    {
+      "vessel_name": "GADUS POSEIDON",
+      "orgnr": "814724492",
+      "bank_segment": "DNB only",
+      "lat": 69.05,
+      "lon": 13.84,
+      "sog": 3.7,
+      "nav": 7
+    },
+    {
+      "vessel_name": "GALANT",
+      "orgnr": "912168328",
+      "bank_segment": "Other bank",
+      "lat": 58.07,
+      "lon": 7.87,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "GARDAR",
+      "orgnr": "980836177",
+      "bank_segment": "DNB only",
+      "lat": 60.0,
+      "lon": 5.11,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "GEIR",
+      "orgnr": "822267262",
+      "bank_segment": "Other bank",
+      "lat": 71.5,
+      "lon": 22.24,
+      "sog": 2.7,
+      "nav": 7
+    },
+    {
+      "vessel_name": "GERD JULIE",
+      "orgnr": "997894227",
+      "bank_segment": "Other bank",
+      "lat": 68.23,
+      "lon": 14.58,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "GERDA MARIE",
+      "orgnr": "986996257",
+      "bank_segment": NaN,
+      "lat": 59.33,
+      "lon": 5.29,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "GERHARD JAKOBSEN",
+      "orgnr": "869121932",
+      "bank_segment": NaN,
+      "lat": 68.13,
+      "lon": 13.43,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "GOLLENES",
+      "orgnr": "992816570",
+      "bank_segment": "Other bank",
+      "lat": 62.34,
+      "lon": 5.64,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "GRANIT",
+      "orgnr": "998367654",
+      "bank_segment": "DNB only",
+      "lat": 76.02,
+      "lon": 30.01,
+      "sog": 5.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "GRIMSHOLM",
+      "orgnr": "915785166",
+      "bank_segment": NaN,
+      "lat": 69.67,
+      "lon": 18.98,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "GR\u00d8NTVEDT",
+      "orgnr": "931817736",
+      "bank_segment": "Other bank",
+      "lat": 63.64,
+      "lon": 9.34,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "GULLHOLMEN",
+      "orgnr": "918784101",
+      "bank_segment": "Other bank",
+      "lat": 71.0,
+      "lon": 24.66,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "GUNNAR JARL",
+      "orgnr": "991960732",
+      "bank_segment": "Other bank",
+      "lat": 69.02,
+      "lon": 15.13,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "GUNNAR K",
+      "orgnr": "980306178",
+      "bank_segment": "Other bank",
+      "lat": 68.91,
+      "lon": 15.08,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "GUNNAR LANGVA",
+      "orgnr": "976547268",
+      "bank_segment": NaN,
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAAKON-JR",
+      "orgnr": "925808423",
+      "bank_segment": NaN,
+      "lat": 68.13,
+      "lon": 13.44,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HALTENTR\u00c5L",
+      "orgnr": "921800428",
+      "bank_segment": "Other bank",
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HARALD JOHAN",
+      "orgnr": "930224650",
+      "bank_segment": "Other bank",
+      "lat": 60.13,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HARDHAUS",
+      "orgnr": "976547691",
+      "bank_segment": "Other bank",
+      "lat": 60.05,
+      "lon": 5.2,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HARGO",
+      "orgnr": "925705152",
+      "bank_segment": "Other bank",
+      "lat": 60.01,
+      "lon": 5.16,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HARHAUG I",
+      "orgnr": "983755577",
+      "bank_segment": "Other bank",
+      "lat": 61.97,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HARTO",
+      "orgnr": "929815211",
+      "bank_segment": "Other bank",
+      "lat": 62.2,
+      "lon": 5.57,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HARVEST",
+      "orgnr": "976547691",
+      "bank_segment": "Other bank",
+      "lat": 60.05,
+      "lon": 5.2,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAVBAS",
+      "orgnr": "829581582",
+      "bank_segment": NaN,
+      "lat": 62.47,
+      "lon": 6.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAVB\u00c5RA",
+      "orgnr": "911894122",
+      "bank_segment": "Other bank",
+      "lat": 69.21,
+      "lon": 14.65,
+      "sog": 1.6,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAVDR\u00d8N",
+      "orgnr": "982165504",
+      "bank_segment": NaN,
+      "lat": 60.3,
+      "lon": 5.21,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "HAVGLANS",
+      "orgnr": "997038991",
+      "bank_segment": "Other bank",
+      "lat": 60.59,
+      "lon": 4.85,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAVSATS",
+      "orgnr": "934631188",
+      "bank_segment": "Other bank",
+      "lat": 62.34,
+      "lon": 5.69,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAVSKJER",
+      "orgnr": "967882410",
+      "bank_segment": "Other bank",
+      "lat": 62.48,
+      "lon": 6.33,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAVSNURP",
+      "orgnr": "977343623",
+      "bank_segment": "Other bank",
+      "lat": 62.68,
+      "lon": 6.67,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HAVSTRAND",
+      "orgnr": "929386868",
+      "bank_segment": "Other bank",
+      "lat": 73.11,
+      "lon": 17.79,
+      "sog": 3.1,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HAVTIND",
+      "orgnr": "916606605",
+      "bank_segment": "DNB only",
+      "lat": 73.02,
+      "lon": 17.32,
+      "sog": 3.4,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HAV\u00d8RNA",
+      "orgnr": "994092995",
+      "bank_segment": "Other bank",
+      "lat": 70.67,
+      "lon": 23.66,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HELLSKJ\u00c6R",
+      "orgnr": "936257852",
+      "bank_segment": "Other bank",
+      "lat": 62.8,
+      "lon": 6.9,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HEPS\u00d8HAV",
+      "orgnr": "967066877",
+      "bank_segment": "Other bank",
+      "lat": 64.32,
+      "lon": 10.45,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HERA",
+      "orgnr": "946438162",
+      "bank_segment": "Other bank",
+      "lat": 80.18,
+      "lon": 16.99,
+      "sog": 1.1,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HERMES",
+      "orgnr": "946438162",
+      "bank_segment": "Other bank",
+      "lat": 75.78,
+      "lon": 30.47,
+      "sog": 2.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HER\u00d8YFJORD",
+      "orgnr": "991713204",
+      "bank_segment": "Other bank",
+      "lat": 62.32,
+      "lon": 5.65,
+      "sog": 0.0,
+      "nav": 8
+    },
+    {
+      "vessel_name": "HEVR\u00d8Y",
+      "orgnr": "917800480",
+      "bank_segment": "DNB + other",
+      "lat": 60.09,
+      "lon": 5.23,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HILDE IREN",
+      "orgnr": "918753354",
+      "bank_segment": "Other bank",
+      "lat": 69.75,
+      "lon": 19.68,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HILLERS\u00d8Y",
+      "orgnr": "916006098",
+      "bank_segment": "Other bank",
+      "lat": 61.29,
+      "lon": 4.63,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HOLM\u00d8Y",
+      "orgnr": "979841345",
+      "bank_segment": "DNB + other",
+      "lat": 76.02,
+      "lon": 29.4,
+      "sog": 2.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "HOVDEN VIKING",
+      "orgnr": "974536986",
+      "bank_segment": "Other bank",
+      "lat": 63.44,
+      "lon": 7.64,
+      "sog": 7.3,
+      "nav": 0
+    },
+    {
+      "vessel_name": "HYDRA",
+      "orgnr": "930095036",
+      "bank_segment": "Other bank",
+      "lat": 70.86,
+      "lon": 29.09,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "H\u00c5FLU",
+      "orgnr": "929824024",
+      "bank_segment": "DNB only",
+      "lat": 59.21,
+      "lon": 5.46,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "H\u00d8V\u00c5GTR\u00c5L",
+      "orgnr": "997089804",
+      "bank_segment": NaN,
+      "lat": 58.12,
+      "lon": 8.21,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "INGEBORG ARNTSEN",
+      "orgnr": "983991599",
+      "bank_segment": "Other bank",
+      "lat": 68.13,
+      "lon": 13.43,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "INGRID MAJALA",
+      "orgnr": "993946370",
+      "bank_segment": "Other bank",
+      "lat": 62.36,
+      "lon": 5.66,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ISHAVET",
+      "orgnr": "938405867",
+      "bank_segment": NaN,
+      "lat": 73.09,
+      "lon": 17.37,
+      "sog": 3.9,
+      "nav": 8
+    },
+    {
+      "vessel_name": "J.A.SENIOR",
+      "orgnr": "919325194",
+      "bank_segment": NaN,
+      "lat": 68.24,
+      "lon": 14.54,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "J.BERGVOLL",
+      "orgnr": "930306029",
+      "bank_segment": "Other bank",
+      "lat": 69.63,
+      "lon": 18.94,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "JARL INGE",
+      "orgnr": "919372419",
+      "bank_segment": "DNB only",
+      "lat": 67.89,
+      "lon": 13.03,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "JARLE BERG",
+      "orgnr": "918047018",
+      "bank_segment": "DNB + other",
+      "lat": 67.66,
+      "lon": 12.71,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "JENS KRISTIAN",
+      "orgnr": "925875813",
+      "bank_segment": "Other bank",
+      "lat": 69.98,
+      "lon": 23.31,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "JOHN W",
+      "orgnr": "924116005",
+      "bank_segment": "Other bank",
+      "lat": 66.91,
+      "lon": 13.6,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "JORUNN K",
+      "orgnr": "917364435",
+      "bank_segment": "DNB + other",
+      "lat": 62.36,
+      "lon": 5.66,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "JOSBERG",
+      "orgnr": "997097424",
+      "bank_segment": "DNB + other",
+      "lat": 63.07,
+      "lon": 5.23,
+      "sog": 1.9,
+      "nav": 3
+    },
+    {
+      "vessel_name": "K. NYVOLL",
+      "orgnr": "927395142",
+      "bank_segment": "Other bank",
+      "lat": 62.57,
+      "lon": 3.74,
+      "sog": 7.3,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KAMILLA GRANDE",
+      "orgnr": "884295262",
+      "bank_segment": "DNB only",
+      "lat": 62.2,
+      "lon": 5.57,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KAP FARVEL",
+      "orgnr": "995476436",
+      "bank_segment": "Other bank",
+      "lat": 70.6,
+      "lon": 18.17,
+      "sog": 2.1,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KARINE H",
+      "orgnr": "927941147",
+      "bank_segment": "DNB only",
+      "lat": 76.31,
+      "lon": 30.15,
+      "sog": 12.9,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KARL-VIKTOR",
+      "orgnr": "921699093",
+      "bank_segment": NaN,
+      "lat": 68.15,
+      "lon": 14.21,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KAROLIMA",
+      "orgnr": "934547942",
+      "bank_segment": "Other bank",
+      "lat": 70.07,
+      "lon": 29.74,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "KASFJORD",
+      "orgnr": "921232888",
+      "bank_segment": "Other bank",
+      "lat": 74.53,
+      "lon": 34.54,
+      "sog": 6.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KE-TO",
+      "orgnr": "919471778",
+      "bank_segment": "Other bank",
+      "lat": 68.13,
+      "lon": 13.85,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KEIPNES",
+      "orgnr": "933901424",
+      "bank_segment": "Other bank",
+      "lat": 69.54,
+      "lon": 17.67,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KILDIN",
+      "orgnr": "999535194",
+      "bank_segment": "Other bank",
+      "lat": 69.7,
+      "lon": 19.02,
+      "sog": 0.1,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KINGS BAY",
+      "orgnr": "917838607",
+      "bank_segment": "Other bank",
+      "lat": 62.32,
+      "lon": 5.66,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KJELL SENIOR",
+      "orgnr": "919255765",
+      "bank_segment": "Other bank",
+      "lat": 68.13,
+      "lon": 13.44,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "KLARA B",
+      "orgnr": "998510228",
+      "bank_segment": "DNB + other",
+      "lat": 68.12,
+      "lon": 13.85,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KL\u00c6VTIND",
+      "orgnr": "987615923",
+      "bank_segment": "Other bank",
+      "lat": 69.38,
+      "lon": 15.88,
+      "sog": 0.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KNUT OLAV",
+      "orgnr": "997894227",
+      "bank_segment": "Other bank",
+      "lat": 63.28,
+      "lon": 7.28,
+      "sog": 0.6,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KORALEN",
+      "orgnr": "932731789",
+      "bank_segment": "Other bank",
+      "lat": 62.6,
+      "lon": 3.7,
+      "sog": 7.2,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KORALHAV",
+      "orgnr": "932731789",
+      "bank_segment": "Other bank",
+      "lat": 72.59,
+      "lon": 25.1,
+      "sog": 1.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KROSSFJORD",
+      "orgnr": "988413585",
+      "bank_segment": "Other bank",
+      "lat": 60.2,
+      "lon": 5.08,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KROSS\u00d8Y",
+      "orgnr": "982165504",
+      "bank_segment": NaN,
+      "lat": 60.3,
+      "lon": 5.21,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KRYSSHOLM",
+      "orgnr": "924986964",
+      "bank_segment": "Other bank",
+      "lat": 63.07,
+      "lon": 7.5,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KVALNES",
+      "orgnr": "998237394",
+      "bank_segment": "Other bank",
+      "lat": 70.38,
+      "lon": 31.1,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "KVANN\u00d8Y",
+      "orgnr": "879910692",
+      "bank_segment": "Other bank",
+      "lat": 67.3,
+      "lon": 14.39,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "KVITUNGEN",
+      "orgnr": "986594094",
+      "bank_segment": NaN,
+      "lat": 69.65,
+      "lon": 18.98,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "K\u00c5GTIND II",
+      "orgnr": "930306029",
+      "bank_segment": "Other bank",
+      "lat": 73.0,
+      "lon": 17.31,
+      "sog": 3.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "LANG\u00d8Y",
+      "orgnr": "979841345",
+      "bank_segment": "DNB + other",
+      "lat": 76.22,
+      "lon": 29.87,
+      "sog": 2.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "LEANDER",
+      "orgnr": "884295262",
+      "bank_segment": "DNB only",
+      "lat": 71.19,
+      "lon": 27.65,
+      "sog": 7.1,
+      "nav": 7
+    },
+    {
+      "vessel_name": "LEIF HELGE",
+      "orgnr": "930023825",
+      "bank_segment": "Other bank",
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 8
+    },
+    {
+      "vessel_name": "LEINEBJ\u00d8RN",
+      "orgnr": "924859512",
+      "bank_segment": "Other bank",
+      "lat": 62.34,
+      "lon": 5.69,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "LEINEBRIS JR",
+      "orgnr": "956455235",
+      "bank_segment": "Other bank",
+      "lat": 63.12,
+      "lon": 7.77,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "LIAFJORD",
+      "orgnr": "992569565",
+      "bank_segment": "Other bank",
+      "lat": 60.3,
+      "lon": 5.13,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "LIAHOLM",
+      "orgnr": "984588003",
+      "bank_segment": "Other bank",
+      "lat": 62.49,
+      "lon": 6.31,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "LIBAS",
+      "orgnr": "992569565",
+      "bank_segment": "Other bank",
+      "lat": 60.3,
+      "lon": 5.13,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "LIGRUNN II",
+      "orgnr": "992569565",
+      "bank_segment": "Other bank",
+      "lat": 60.27,
+      "lon": 5.1,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "LILLY MAUD",
+      "orgnr": "990026149",
+      "bank_segment": "Other bank",
+      "lat": 60.15,
+      "lon": 5.38,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "LINNEA",
+      "orgnr": "891802862",
+      "bank_segment": NaN,
+      "lat": 59.06,
+      "lon": 10.41,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "LISE BEATE",
+      "orgnr": "912289184",
+      "bank_segment": "Other bank",
+      "lat": 62.3,
+      "lon": 5.13,
+      "sog": 0.6,
+      "nav": 7
+    },
+    {
+      "vessel_name": "LOFOTV\u00c6RING",
+      "orgnr": "993866202",
+      "bank_segment": NaN,
+      "lat": 68.24,
+      "lon": 14.58,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "LOFOTV\u00c6RING II",
+      "orgnr": "917788251",
+      "bank_segment": NaN,
+      "lat": 69.0,
+      "lon": 15.88,
+      "sog": 7.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "LUR\u00d8YBAS",
+      "orgnr": "974379066",
+      "bank_segment": "Other bank",
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "LYSB\u00d8EN II",
+      "orgnr": "920630774",
+      "bank_segment": "Other bank",
+      "lat": 68.09,
+      "lon": 13.22,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "L\u00d8NNINGEN",
+      "orgnr": "921599706",
+      "bank_segment": "DNB + other",
+      "lat": 59.61,
+      "lon": 5.25,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "M.YTTERSTAD",
+      "orgnr": "990284202",
+      "bank_segment": "Other bank",
+      "lat": 62.47,
+      "lon": 6.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "MAGNE ARVESEN",
+      "orgnr": "964867321",
+      "bank_segment": "Other bank",
+      "lat": 71.92,
+      "lon": 18.63,
+      "sog": 11.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "MANON",
+      "orgnr": "979356749",
+      "bank_segment": "DNB + other",
+      "lat": 60.01,
+      "lon": 5.21,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "MARIE",
+      "orgnr": "898569632",
+      "bank_segment": "Other bank",
+      "lat": 70.68,
+      "lon": 30.55,
+      "sog": 2.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "MARILENA MI",
+      "orgnr": "997306678",
+      "bank_segment": "Other bank",
+      "lat": 63.05,
+      "lon": 6.34,
+      "sog": 1.5,
+      "nav": 15
+    },
+    {
+      "vessel_name": "MARITA KRISTIN",
+      "orgnr": "923477020",
+      "bank_segment": "Other bank",
+      "lat": 62.55,
+      "lon": 6.28,
+      "sog": 0.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "MARTIN",
+      "orgnr": "917460043",
+      "bank_segment": "DNB + other",
+      "lat": 70.63,
+      "lon": 29.72,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "MEL\u00d8YFJORD",
+      "orgnr": "986464336",
+      "bank_segment": "DNB + other",
+      "lat": 66.79,
+      "lon": 13.45,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "MIDSUND",
+      "orgnr": "989032291",
+      "bank_segment": "DNB only",
+      "lat": 62.69,
+      "lon": 6.64,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "MOLINERGUTT",
+      "orgnr": "983478603",
+      "bank_segment": "Other bank",
+      "lat": 59.23,
+      "lon": 5.18,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "MOLNES",
+      "orgnr": "821406862",
+      "bank_segment": "Other bank",
+      "lat": 73.09,
+      "lon": 17.79,
+      "sog": 3.2,
+      "nav": 7
+    },
+    {
+      "vessel_name": "MONSUN",
+      "orgnr": "993185523",
+      "bank_segment": "Other bank",
+      "lat": 58.71,
+      "lon": 10.5,
+      "sog": 3.2,
+      "nav": 7
+    },
+    {
+      "vessel_name": "MORTEN EINAR",
+      "orgnr": "923131647",
+      "bank_segment": "Other bank",
+      "lat": 60.11,
+      "lon": 5.17,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "MYREBAS",
+      "orgnr": "920958834",
+      "bank_segment": "Other bank",
+      "lat": 68.91,
+      "lon": 15.08,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NERA",
+      "orgnr": "986092153",
+      "bank_segment": "Other bank",
+      "lat": 59.61,
+      "lon": 5.24,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "NESBAKK",
+      "orgnr": "925833495",
+      "bank_segment": "Other bank",
+      "lat": 71.69,
+      "lon": 28.63,
+      "sog": 2.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "NESEGUTTEN",
+      "orgnr": "924563419",
+      "bank_segment": "Other bank",
+      "lat": 57.47,
+      "lon": 5.94,
+      "sog": 2.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NESHOLMEN",
+      "orgnr": "994268511",
+      "bank_segment": "DNB only",
+      "lat": 69.67,
+      "lon": 18.75,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NORD-FUGL\u00d8Y",
+      "orgnr": "925834823",
+      "bank_segment": "Other bank",
+      "lat": 69.67,
+      "lon": 18.75,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NORDAN",
+      "orgnr": "922869162",
+      "bank_segment": "Other bank",
+      "lat": 61.09,
+      "lon": 2.62,
+      "sog": 2.6,
+      "nav": 5
+    },
+    {
+      "vessel_name": "NORDBANKEN",
+      "orgnr": "930023825",
+      "bank_segment": "Other bank",
+      "lat": 69.51,
+      "lon": 17.91,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "NORDBAS",
+      "orgnr": "914524822",
+      "bank_segment": "Other bank",
+      "lat": 64.63,
+      "lon": 9.3,
+      "sog": 9.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "NORDFISK",
+      "orgnr": "921145705",
+      "bank_segment": NaN,
+      "lat": 63.05,
+      "lon": 7.51,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "NORDHAVET",
+      "orgnr": "917921830",
+      "bank_segment": NaN,
+      "lat": 68.93,
+      "lon": 17.13,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "NORDSJ\u00d8BAS",
+      "orgnr": "914908485",
+      "bank_segment": "Other bank",
+      "lat": 62.32,
+      "lon": 5.66,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NORDSTAR",
+      "orgnr": "979397720",
+      "bank_segment": "Other bank",
+      "lat": 64.63,
+      "lon": 9.11,
+      "sog": 0.5,
+      "nav": 7
+    },
+    {
+      "vessel_name": "NORDTIND",
+      "orgnr": "916606605",
+      "bank_segment": "DNB only",
+      "lat": 76.22,
+      "lon": 29.55,
+      "sog": 2.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NY-VIKING",
+      "orgnr": "984365756",
+      "bank_segment": "Other bank",
+      "lat": 61.94,
+      "lon": 5.12,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NYBO",
+      "orgnr": "919027886",
+      "bank_segment": "Other bank",
+      "lat": 62.68,
+      "lon": 6.64,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "NYG\u00c5RD SENIOR",
+      "orgnr": "925808423",
+      "bank_segment": NaN,
+      "lat": 68.13,
+      "lon": 13.44,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "NYSTR\u00d8M",
+      "orgnr": "919028041",
+      "bank_segment": "DNB only",
+      "lat": 62.69,
+      "lon": 6.64,
+      "sog": 0.0,
+      "nav": 8
+    },
+    {
+      "vessel_name": "NYTIND",
+      "orgnr": "976078101",
+      "bank_segment": NaN,
+      "lat": 71.21,
+      "lon": 25.1,
+      "sog": 7.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "O.HUSBY",
+      "orgnr": "929865499",
+      "bank_segment": "Other bank",
+      "lat": 68.15,
+      "lon": 10.7,
+      "sog": 8.3,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ODANE",
+      "orgnr": "894888202",
+      "bank_segment": "Other bank",
+      "lat": 68.91,
+      "lon": 15.08,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ODD LUNDBERG",
+      "orgnr": "992093382",
+      "bank_segment": "Other bank",
+      "lat": 68.69,
+      "lon": 17.43,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "OLAGUTT",
+      "orgnr": "968571303",
+      "bank_segment": "Other bank",
+      "lat": 68.64,
+      "lon": 15.52,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "OLE OSKAR",
+      "orgnr": "918033068",
+      "bank_segment": "DNB only",
+      "lat": 71.08,
+      "lon": 28.56,
+      "sog": 1.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ORFJORD",
+      "orgnr": "927518996",
+      "bank_segment": "Other bank",
+      "lat": 63.0,
+      "lon": 7.4,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ORSKJ\u00c6R",
+      "orgnr": "914053013",
+      "bank_segment": "Other bank",
+      "lat": 59.82,
+      "lon": 5.16,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "OSVALDSON",
+      "orgnr": "890632912",
+      "bank_segment": "Other bank",
+      "lat": 71.15,
+      "lon": 27.3,
+      "sog": 8.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "PAULINE",
+      "orgnr": "921524307",
+      "bank_segment": NaN,
+      "lat": 70.03,
+      "lon": 20.97,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "PIRAJA",
+      "orgnr": "927989484",
+      "bank_segment": "DNB only",
+      "lat": 57.88,
+      "lon": 9.19,
+      "sog": 1.4,
+      "nav": 0
+    },
+    {
+      "vessel_name": "POLAR PIONEER",
+      "orgnr": "994496263",
+      "bank_segment": NaN,
+      "lat": 74.56,
+      "lon": 35.71,
+      "sog": 9.2,
+      "nav": 7
+    },
+    {
+      "vessel_name": "POSEIDON",
+      "orgnr": "912168328",
+      "bank_segment": "Other bank",
+      "lat": 58.07,
+      "lon": 7.87,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "PRESTFJORD",
+      "orgnr": "979841345",
+      "bank_segment": "DNB + other",
+      "lat": 68.18,
+      "lon": 13.01,
+      "sog": 11.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "PROWESS",
+      "orgnr": "914145538",
+      "bank_segment": "Other bank",
+      "lat": 60.11,
+      "lon": 5.16,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "QUO VADIS",
+      "orgnr": "923474536",
+      "bank_segment": "Other bank",
+      "lat": 59.61,
+      "lon": 5.24,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "RADEK",
+      "orgnr": "925705152",
+      "bank_segment": "Other bank",
+      "lat": 61.99,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "RAGNHILD KRISTINE",
+      "orgnr": "921605196",
+      "bank_segment": "Other bank",
+      "lat": 62.81,
+      "lon": 6.91,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "RAMOEN",
+      "orgnr": "920767443",
+      "bank_segment": "Other bank",
+      "lat": 73.04,
+      "lon": 17.56,
+      "sog": 3.1,
+      "nav": 7
+    },
+    {
+      "vessel_name": "RAUNEFJORD",
+      "orgnr": "893347372",
+      "bank_segment": "DNB only",
+      "lat": 60.18,
+      "lon": 5.09,
+      "sog": 0.2,
+      "nav": 0
+    },
+    {
+      "vessel_name": "REBEKKA L",
+      "orgnr": "925977624",
+      "bank_segment": "Other bank",
+      "lat": 61.98,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "REINEBUEN",
+      "orgnr": "930004839",
+      "bank_segment": NaN,
+      "lat": 70.59,
+      "lon": 30.4,
+      "sog": 8.3,
+      "nav": 0
+    },
+    {
+      "vessel_name": "REINEFANGST",
+      "orgnr": "985763275",
+      "bank_segment": NaN,
+      "lat": 68.23,
+      "lon": 14.57,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "REM\u00d8Y",
+      "orgnr": "831156872",
+      "bank_segment": "Other bank",
+      "lat": 75.53,
+      "lon": 31.83,
+      "sog": 2.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "RINGSKJ\u00c6R NORD",
+      "orgnr": "995695707",
+      "bank_segment": NaN,
+      "lat": 68.08,
+      "lon": 13.17,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "RISVIK",
+      "orgnr": "880520482",
+      "bank_segment": "Other bank",
+      "lat": 71.18,
+      "lon": 27.63,
+      "sog": 0.8,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ROALDNES",
+      "orgnr": "821881242",
+      "bank_segment": "Other bank",
+      "lat": 73.1,
+      "lon": 18.07,
+      "sog": 3.5,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ROALDSEN",
+      "orgnr": "955320700",
+      "bank_segment": NaN,
+      "lat": 58.44,
+      "lon": 5.99,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ROAR K",
+      "orgnr": "933901424",
+      "bank_segment": "Other bank",
+      "lat": 69.59,
+      "lon": 17.52,
+      "sog": 5.8,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ROLF ASBJ\u00d8RN",
+      "orgnr": "913859278",
+      "bank_segment": "Other bank",
+      "lat": 66.85,
+      "lon": 8.49,
+      "sog": 9.6,
+      "nav": 7
+    },
+    {
+      "vessel_name": "ROWENTA",
+      "orgnr": "823750102",
+      "bank_segment": "DNB + other",
+      "lat": 70.86,
+      "lon": 29.09,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "RUNING",
+      "orgnr": "894924632",
+      "bank_segment": "Other bank",
+      "lat": 62.46,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "RYPEFJORD",
+      "orgnr": "927583321",
+      "bank_segment": "DNB only",
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "R\u00d8DHOLMEN",
+      "orgnr": "920888461",
+      "bank_segment": "DNB only",
+      "lat": 68.42,
+      "lon": 16.0,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "SAGA",
+      "orgnr": "831200952",
+      "bank_segment": "Other bank",
+      "lat": 59.08,
+      "lon": 10.87,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SAGA POLARIS",
+      "orgnr": "919765410",
+      "bank_segment": "Other bank",
+      "lat": 70.47,
+      "lon": 22.54,
+      "sog": 8.8,
+      "nav": 8
+    },
+    {
+      "vessel_name": "SANDV\u00c6R",
+      "orgnr": "988410306",
+      "bank_segment": NaN,
+      "lat": 67.93,
+      "lon": 13.09,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SARA KARIN",
+      "orgnr": "932120372",
+      "bank_segment": "Other bank",
+      "lat": 69.57,
+      "lon": 18.81,
+      "sog": 8.1,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SCOMBRUS",
+      "orgnr": "932459760",
+      "bank_segment": "Other bank",
+      "lat": 59.41,
+      "lon": 5.27,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SEBULON",
+      "orgnr": "928233375",
+      "bank_segment": "Other bank",
+      "lat": 58.45,
+      "lon": 5.98,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SEGLA",
+      "orgnr": "993130605",
+      "bank_segment": "Other bank",
+      "lat": 70.64,
+      "lon": 29.73,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "SELHEIM",
+      "orgnr": "932332930",
+      "bank_segment": "Other bank",
+      "lat": 70.07,
+      "lon": 29.75,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SELV\u00c5G SENIOR",
+      "orgnr": "942322348",
+      "bank_segment": "Other bank",
+      "lat": 66.75,
+      "lon": 13.54,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "SENIOR",
+      "orgnr": "879910692",
+      "bank_segment": "Other bank",
+      "lat": 59.82,
+      "lon": 5.26,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SENJA",
+      "orgnr": "930306029",
+      "bank_segment": "Other bank",
+      "lat": 76.37,
+      "lon": 30.3,
+      "sog": 2.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SENJAFISK",
+      "orgnr": "993130605",
+      "bank_segment": "Other bank",
+      "lat": 62.49,
+      "lon": 6.23,
+      "sog": 11.0,
+      "nav": 8
+    },
+    {
+      "vessel_name": "SENJAV\u00c6RING",
+      "orgnr": "919330538",
+      "bank_segment": NaN,
+      "lat": 69.54,
+      "lon": 17.67,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "SILVER BAY",
+      "orgnr": "998556880",
+      "bank_segment": "Other bank",
+      "lat": 58.45,
+      "lon": 6.0,
+      "sog": 0.0,
+      "nav": 8
+    },
+    {
+      "vessel_name": "SJOHAV",
+      "orgnr": "928757064",
+      "bank_segment": "Other bank",
+      "lat": 59.8,
+      "lon": 5.74,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SJ\u00d8LIV",
+      "orgnr": "979750579",
+      "bank_segment": NaN,
+      "lat": 59.12,
+      "lon": 10.86,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SJ\u00d8V\u00c6R",
+      "orgnr": "985781109",
+      "bank_segment": "Other bank",
+      "lat": 72.31,
+      "lon": 21.32,
+      "sog": 1.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SKAG\u00d8YSUND",
+      "orgnr": "983232000",
+      "bank_segment": "Other bank",
+      "lat": 69.63,
+      "lon": 18.0,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "SKOLMEN",
+      "orgnr": "922078718",
+      "bank_segment": NaN,
+      "lat": 68.07,
+      "lon": 13.54,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SKOMV\u00c6RFISK",
+      "orgnr": "816328802",
+      "bank_segment": "DNB only",
+      "lat": 67.99,
+      "lon": 13.81,
+      "sog": 6.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SKOTTIND",
+      "orgnr": "918832807",
+      "bank_segment": NaN,
+      "lat": 68.13,
+      "lon": 13.43,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SKULBAREN",
+      "orgnr": "921455771",
+      "bank_segment": NaN,
+      "lat": 69.63,
+      "lon": 18.0,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SK\u00c5R SENIOR",
+      "orgnr": "971142820",
+      "bank_segment": "Other bank",
+      "lat": 62.32,
+      "lon": 5.65,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SLAATTER\u00d8Y",
+      "orgnr": "979356749",
+      "bank_segment": "DNB + other",
+      "lat": 60.0,
+      "lon": 2.94,
+      "sog": 4.4,
+      "nav": 8
+    },
+    {
+      "vessel_name": "SLETTENBERG",
+      "orgnr": "994267264",
+      "bank_segment": "Other bank",
+      "lat": 69.91,
+      "lon": 20.16,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SLETTHOLMEN",
+      "orgnr": "974379066",
+      "bank_segment": "Other bank",
+      "lat": 69.67,
+      "lon": 18.98,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SMARAGD",
+      "orgnr": "926791311",
+      "bank_segment": "Other bank",
+      "lat": 62.34,
+      "lon": 5.69,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "SOYA",
+      "orgnr": "925360694",
+      "bank_segment": "DNB only",
+      "lat": 71.09,
+      "lon": 28.66,
+      "sog": 2.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SPIRIT",
+      "orgnr": "828156632",
+      "bank_segment": "Other bank",
+      "lat": 69.09,
+      "lon": 17.42,
+      "sog": 6.9,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SPJ\u00c6RINGEN",
+      "orgnr": "991014896",
+      "bank_segment": "Other bank",
+      "lat": 61.83,
+      "lon": 4.67,
+      "sog": 7.9,
+      "nav": 7
+    },
+    {
+      "vessel_name": "STEINEVIK",
+      "orgnr": "920422381",
+      "bank_segment": NaN,
+      "lat": 59.61,
+      "lon": 5.77,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "STIAN-ANDRE",
+      "orgnr": "917418500",
+      "bank_segment": "Other bank",
+      "lat": 70.01,
+      "lon": 20.95,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "STJERNTIND",
+      "orgnr": "919608781",
+      "bank_segment": "Other bank",
+      "lat": 69.66,
+      "lon": 18.97,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "STOREGG",
+      "orgnr": "917998981",
+      "bank_segment": "Other bank",
+      "lat": 63.39,
+      "lon": 7.64,
+      "sog": 7.9,
+      "nav": 8
+    },
+    {
+      "vessel_name": "STOREKNUT",
+      "orgnr": "978637299",
+      "bank_segment": NaN,
+      "lat": 60.11,
+      "lon": 5.16,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "STORMFUGLEN",
+      "orgnr": "915108547",
+      "bank_segment": "Other bank",
+      "lat": 71.03,
+      "lon": 26.24,
+      "sog": 0.5,
+      "nav": 0
+    },
+    {
+      "vessel_name": "STORSTEIN",
+      "orgnr": "929618297",
+      "bank_segment": "Other bank",
+      "lat": 61.97,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "STORVIG",
+      "orgnr": "825813942",
+      "bank_segment": "Other bank",
+      "lat": 64.18,
+      "lon": 5.72,
+      "sog": 0.9,
+      "nav": 7
+    },
+    {
+      "vessel_name": "STRAND SENIOR",
+      "orgnr": "980863743",
+      "bank_segment": "Other bank",
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "STRAUMBAS",
+      "orgnr": "984660626",
+      "bank_segment": "DNB + other",
+      "lat": 59.61,
+      "lon": 5.81,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "STRAUMBERG",
+      "orgnr": "997894227",
+      "bank_segment": "Other bank",
+      "lat": 63.05,
+      "lon": 7.51,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ST\u00d8DIG",
+      "orgnr": "959908214",
+      "bank_segment": "Other bank",
+      "lat": 71.16,
+      "lon": 23.72,
+      "sog": 5.1,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SUNDER\u00d8Y",
+      "orgnr": "979841345",
+      "bank_segment": "DNB + other",
+      "lat": 76.24,
+      "lon": 29.78,
+      "sog": 3.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SUNNY LADY",
+      "orgnr": "998540151",
+      "bank_segment": "Other bank",
+      "lat": 62.32,
+      "lon": 5.76,
+      "sog": 10.3,
+      "nav": 0
+    },
+    {
+      "vessel_name": "SVEN\u00d8R",
+      "orgnr": "994268511",
+      "bank_segment": "DNB only",
+      "lat": 71.2,
+      "lon": 27.94,
+      "sog": 0.6,
+      "nav": 7
+    },
+    {
+      "vessel_name": "SYNES",
+      "orgnr": "921881347",
+      "bank_segment": "Other bank",
+      "lat": 71.48,
+      "lon": 19.97,
+      "sog": 3.3,
+      "nav": 7
+    },
+    {
+      "vessel_name": "S\u00c6BJ\u00d8RN",
+      "orgnr": "930888095",
+      "bank_segment": NaN,
+      "lat": 62.31,
+      "lon": 6.1,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "S\u00c6VAR JR",
+      "orgnr": "984036906",
+      "bank_segment": "Other bank",
+      "lat": 62.47,
+      "lon": 6.12,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "S\u00d8RB\u00d8EN",
+      "orgnr": "932976188",
+      "bank_segment": "Other bank",
+      "lat": 63.43,
+      "lon": 7.85,
+      "sog": 0.0,
+      "nav": 2
+    },
+    {
+      "vessel_name": "S\u00d8RKAPP",
+      "orgnr": "930306029",
+      "bank_segment": "Other bank",
+      "lat": 69.69,
+      "lon": 19.01,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "S\u00d8R\u00d8YFISK",
+      "orgnr": "991387374",
+      "bank_segment": "Other bank",
+      "lat": 71.16,
+      "lon": 23.73,
+      "sog": 5.7,
+      "nav": 0
+    },
+    {
+      "vessel_name": "TEIGENES",
+      "orgnr": "921159358",
+      "bank_segment": "Other bank",
+      "lat": 62.29,
+      "lon": 5.74,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "TEINESKJ\u00c6R",
+      "orgnr": "933107159",
+      "bank_segment": "Other bank",
+      "lat": 61.98,
+      "lon": 5.14,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "TENOR",
+      "orgnr": "991004394",
+      "bank_segment": "Other bank",
+      "lat": 73.88,
+      "lon": 32.78,
+      "sog": 1.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "THEA MATHILDE",
+      "orgnr": "827494682",
+      "bank_segment": "DNB only",
+      "lat": 69.54,
+      "lon": 17.67,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "TOPAS",
+      "orgnr": "825654372",
+      "bank_segment": "Other bank",
+      "lat": 62.51,
+      "lon": 6.1,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "TRIO",
+      "orgnr": "925838713",
+      "bank_segment": "DNB + other",
+      "lat": 67.66,
+      "lon": 12.7,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "TRONDSKJ\u00c6R",
+      "orgnr": "912289184",
+      "bank_segment": "Other bank",
+      "lat": 63.29,
+      "lon": 7.28,
+      "sog": 1.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "TRYGVASON",
+      "orgnr": "926734539",
+      "bank_segment": "Other bank",
+      "lat": 59.6,
+      "lon": 5.23,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "TRYGVE B",
+      "orgnr": "992091541",
+      "bank_segment": "DNB only",
+      "lat": 68.07,
+      "lon": 13.54,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "TUNFISK",
+      "orgnr": "987987898",
+      "bank_segment": "Other bank",
+      "lat": 59.79,
+      "lon": 5.68,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ULA",
+      "orgnr": "984336659",
+      "bank_segment": "DNB only",
+      "lat": 69.34,
+      "lon": 17.11,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "UTSYN",
+      "orgnr": "913266897",
+      "bank_segment": "Other bank",
+      "lat": 59.75,
+      "lon": 5.15,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "VEA",
+      "orgnr": "864329462",
+      "bank_segment": "DNB only",
+      "lat": 59.29,
+      "lon": 5.24,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "VEIDAR",
+      "orgnr": "929873939",
+      "bank_segment": "Other bank",
+      "lat": 71.92,
+      "lon": 26.48,
+      "sog": 2.4,
+      "nav": 0
+    },
+    {
+      "vessel_name": "VEIDING",
+      "orgnr": "985803749",
+      "bank_segment": NaN,
+      "lat": 60.64,
+      "lon": 2.43,
+      "sog": 2.3,
+      "nav": 5
+    },
+    {
+      "vessel_name": "VENDLA",
+      "orgnr": "982165407",
+      "bank_segment": "Other bank",
+      "lat": 60.11,
+      "lon": 5.16,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "VESTAVIND",
+      "orgnr": "986931643",
+      "bank_segment": "Other bank",
+      "lat": 57.92,
+      "lon": 7.45,
+      "sog": 7.8,
+      "nav": 7
+    },
+    {
+      "vessel_name": "VESTFART",
+      "orgnr": "997072405",
+      "bank_segment": "Other bank",
+      "lat": 61.78,
+      "lon": 4.95,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "VESTFISK",
+      "orgnr": "933577589",
+      "bank_segment": "Other bank",
+      "lat": 62.15,
+      "lon": 5.31,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "VESTLAND ARCTIC",
+      "orgnr": "926453866",
+      "bank_segment": "Other bank",
+      "lat": 60.11,
+      "lon": 5.16,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "VESTTIND",
+      "orgnr": "916606605",
+      "bank_segment": "DNB only",
+      "lat": 65.64,
+      "lon": 8.96,
+      "sog": 3.2,
+      "nav": 7
+    },
+    {
+      "vessel_name": "VIKAFJORD",
+      "orgnr": "926717774",
+      "bank_segment": "Other bank",
+      "lat": 59.61,
+      "lon": 5.23,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "VIKANTIND",
+      "orgnr": "976735137",
+      "bank_segment": "DNB + other",
+      "lat": 68.82,
+      "lon": 14.55,
+      "sog": 0.0,
+      "nav": 13
+    },
+    {
+      "vessel_name": "VIKAN\u00d8Y",
+      "orgnr": "976735137",
+      "bank_segment": "DNB + other",
+      "lat": 68.74,
+      "lon": 14.58,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "VIKINGBANK",
+      "orgnr": "976117492",
+      "bank_segment": "DNB only",
+      "lat": 59.34,
+      "lon": 5.3,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "VIMA",
+      "orgnr": "914047757",
+      "bank_segment": "Other bank",
+      "lat": 70.36,
+      "lon": 31.03,
+      "sog": 0.0,
+      "nav": 15
+    },
+    {
+      "vessel_name": "VOLDNES",
+      "orgnr": "951091405",
+      "bank_segment": "Other bank",
+      "lat": 69.68,
+      "lon": 19.0,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "VOLLEROSA",
+      "orgnr": "981548108",
+      "bank_segment": "Other bank",
+      "lat": 62.58,
+      "lon": 6.13,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "VONAR",
+      "orgnr": "929913167",
+      "bank_segment": "Other bank",
+      "lat": 72.0,
+      "lon": 23.34,
+      "sog": 1.5,
+      "nav": 7
+    },
+    {
+      "vessel_name": "V\u00c5GAN",
+      "orgnr": "978671845",
+      "bank_segment": NaN,
+      "lat": 58.34,
+      "lon": 8.65,
+      "sog": 0.0,
+      "nav": 7
+    },
+    {
+      "vessel_name": "WIKER\u00d8Y SENIOR",
+      "orgnr": "918798420",
+      "bank_segment": "DNB + other",
+      "lat": 71.17,
+      "lon": 27.79,
+      "sog": 1.8,
+      "nav": 0
+    },
+    {
+      "vessel_name": "ZENIT",
+      "orgnr": "974495848",
+      "bank_segment": NaN,
+      "lat": 59.34,
+      "lon": 5.3,
+      "sog": 0.0,
+      "nav": 5
+    },
+    {
+      "vessel_name": "\u00c5RVIKSAND",
+      "orgnr": "816120322",
+      "bank_segment": "DNB only",
+      "lat": 69.96,
+      "lon": 18.79,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "\u00d8KSNESV\u00c6RING 2",
+      "orgnr": "930145572",
+      "bank_segment": NaN,
+      "lat": 68.91,
+      "lon": 15.07,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "\u00d8STERFJORD",
+      "orgnr": "917203563",
+      "bank_segment": "Other bank",
+      "lat": 70.64,
+      "lon": 29.73,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "\u00d8YASKJ\u00c6R",
+      "orgnr": "992852267",
+      "bank_segment": "Other bank",
+      "lat": 67.66,
+      "lon": 12.73,
+      "sog": 1.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "\u00d8YFJORD",
+      "orgnr": "934667352",
+      "bank_segment": "Other bank",
+      "lat": 69.93,
+      "lon": 17.7,
+      "sog": 2.2,
+      "nav": 7
+    },
+    {
+      "vessel_name": "\u00d8YGUTT",
+      "orgnr": "927943018",
+      "bank_segment": "Other bank",
+      "lat": 66.37,
+      "lon": 12.59,
+      "sog": 0.0,
+      "nav": 0
+    },
+    {
+      "vessel_name": "\u00d8YGUTT",
+      "orgnr": "995695707",
+      "bank_segment": NaN,
+      "lat": 68.08,
+      "lon": 13.17,
+      "sog": 0.0,
+      "nav": 15
+    }
+  ],
+  "updated": "2026-05-23"
+}
